@@ -1,0 +1,13 @@
+# Ignore generated files
+indexed/
+feedback/training_files/
+models/
+proposals/
+*.npy
+*.faiss
+*.png
+
+# Python ignores
+__pycache__/
+*.pyc
+.DS_Store
