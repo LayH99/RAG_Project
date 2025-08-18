@@ -1,7 +1,9 @@
 # RAG Project: Proposal Slide Retriever
 
+First project as a developer! (Sort off...)
+
 This project implements a Retrieval-Augmented Generation (RAG) pipeline to **search and retrieve slides from past commercial proposals**.  
-It uses **SentenceTransformers** to embed slide text, **FAISS** (or brute-force cosine similarity) for retrieval, and a **CrossEncoder reranker** fine-tuned with user feedback.
+It uses **SentenceTransformers** to embed slide text, **FAISS** for retrieval, and a **CrossEncoder reranker** fine-tuned with user feedback.
 
 ---
 
@@ -21,7 +23,6 @@ It uses **SentenceTransformers** to embed slide text, **FAISS** (or brute-force 
 
 - **Model training** (`train_reranker.py`):  
   - Fine-tunes a CrossEncoder reranker using feedback.  
-  - Supports **hard negative mining** from FAISS.  
   - Saves trained models in `/models`.
 
 ---
@@ -30,5 +31,5 @@ It uses **SentenceTransformers** to embed slide text, **FAISS** (or brute-force 
 
 ### 1. Clone repository
 ```bash
-git clone https://github.com/YOUR-USERNAME/rag-proposals.git
+git clone https://github.com/LayH99/rag-proposals.git
 cd rag-proposals
